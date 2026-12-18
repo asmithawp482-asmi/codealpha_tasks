@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaFlow | Learn Beyond Words</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">L</div>
+            <div>
+                <h2>LinguaFlow</h2>
+                <p>LEARN BEYOND WORDS</p>
+            </div>
+        </div>
+
+        <p class="menu-title">YOUR SPACE</p>
+
+        <nav>
+            <a href="#dashboard" class="nav-link active">⌂ Dashboard</a>
+            <a href="#learn" class="nav-link">✦ Learn Words</a>
+            <a href="#quiz" class="nav-link">▣ Quick Quiz</a>
+            <a href="#saved" class="nav-link">♡ Saved Words</a>
+        </nav>
+
+        <div class="sidebar-note">
+            <span>✧ DAILY REMINDER</span>
+            <h3>A new language is a new way to see the world.</h3>
+        </div>
+
+        <p class="sidebar-footer">YOUR JOURNEY STARTS HERE.</p>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar" id="dashboard">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL LANGUAGE SPACE</p>
+                <h1>Learn something <span>new.</span></h1>
+                <p class="welcome">Small lessons. Big progress.</p>
+            </div>
+            <div class="streak">🔥 <span id="streak">0</span> DAY STREAK</div>
+        </header>
+
+        <section class="welcome-card">
+            <div>
+                <span class="tag">YOUR NEXT CHAPTER</span>
+                <h2>Words open<br>new worlds.</h2>
+                <p>Build your vocabulary one word at a time.</p>
+                <a href="#learn" class="start-btn">Start learning ↗</a>
+            </div>
+            <div class="welcome-art">Aa<span>文</span></div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>WORDS LEARNED</span>
+                <h2 id="learnedCount">0</h2>
+                <p>Your vocabulary growth</p>
+            </div>
+            <div class="stat-card">
+                <span>QUIZ SCORE</span>
+                <h2 id="quizScore">0%</h2>
+                <p>Your best performance</p>
+            </div>
+            <div class="stat-card">
+                <span>SAVED WORDS</span>
+                <h2 id="savedCount">0</h2>
+                <p>Your personal collection</p>
+            </div>
+        </section>
+
+        <section class="learning-section" id="learn">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPAND YOUR VOCABULARY</p>
+                    <h2>Today's word</h2>
+                </div>
+                <span class="word-number" id="wordNumber">WORD 01</span>
+            </div>
+
+            <div class="word-card">
+                <div class="word-top">
+                    <span class="word-tag">✦ WORD OF THE DAY</span>
+                    <button id="saveWordBtn" class="save-btn">♡ Save word</button>
+                </div>
+
+                <h2 id="word">Serendipity</h2>
+                <p class="pronunciation" id="pronunciation">/ˌser.ənˈdɪp.ə.ti/</p>
+                <h3 id="meaning">The occurrence of happy and unexpected discoveries.</h3>
+                <div class="example">
+                    <span>EXAMPLE</span>
+                    <p id="example">Meeting an old friend at the library was pure serendipity.</p>
+                </div>
+
+                <div class="word-actions">
+                    <button id="previousWord">← Previous</button>
+                    <button id="nextWord">Next word →</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="quiz-section" id="quiz">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+                    <h2>Quick quiz</h2>
+                </div>
+                <span class="quiz-label">4 OPTIONS · 1 ANSWER</span>
+            </div>
+
+            <div class="quiz-card">
+                <p class="question-count" id="questionCount">QUESTION 01</p>
+                <h3 id="question">What does "Serendipity" mean?</h3>
+                <div id="options" class="options"></div>
+                <p id="feedback" class="feedback" aria-live="polite"></p>
+                <button id="nextQuestion" class="next-question" disabled>Next question →</button>
+            </div>
+        </section>
+
+        <section class="saved-section" id="saved">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL DICTIONARY</p>
+                    <h2>Saved words ♡</h2>
+                </div>
+            </div>
+            <div id="savedWords" class="saved-grid">
+                <p class="empty-state">Your saved words will appear here.</p>
+            </div>
+        </section>
+
+        <footer>LINGUAFLOW © 2026 · LEARN BEYOND WORDS ✦</footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
