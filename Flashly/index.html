@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flashly | Smart Learning Space</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">F</div>
+            <h2>flashly<span>.</span></h2>
+        </div>
+
+        <p class="menu-label">WORKSPACE</p>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-link active">
+                <span>⌂</span> Dashboard
+            </a>
+
+           <a href="#collection" class="nav-link">
+    <span>📚</span> My Flashcards
+</a>
+
+            <a href="#manage" class="nav-link">
+                <span>＋</span> Create Cards
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-tip">
+                <span class="tip-icon">✦</span>
+                <h3>Keep growing!</h3>
+                <p>Small steps every day lead to big results.</p>
+            </div>
+
+            <p class="sidebar-footer">Your space to learn better.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <div>
+                <p class="top-label">YOUR LEARNING SPACE</p>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">L</div>
+                <div>
+                    <h4>Learner</h4>
+                    <p>Keep learning</p>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <div class="welcome-section">
+                <div>
+                    <span class="welcome-tag">✦ YOUR DAILY LEARNING JOURNEY</span>
+
+                    <h1>Learn something<br>
+                    <span>amazing today.</span></h1>
+
+                    <p>Build knowledge one flashcard at a time.</p>
+
+                    <a href="#study" class="primary-link">
+                        Start Learning →
+                    </a>
+                </div>
+
+                <div class="welcome-art">
+                    <div class="art-circle">
+                        <span>✧</span>
+                        <div class="art-card">
+                            <span>✦</span>
+                            <h3>Learn.</h3>
+                            <p>Practice. Grow.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Statistics -->
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">YOUR OVERVIEW</p>
+                    <h2>Learning snapshot</h2>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total flashcards</span>
+                        <span class="stat-icon purple">▣</span>
+                    </div>
+                    <h2 id="totalCards">0</h2>
+                    <p>Cards in your collection</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Current card</span>
+                        <span class="stat-icon orange">✦</span>
+                    </div>
+                    <h2 id="currentCard">0</h2>
+                    <p>Your current learning position</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Learning mode</span>
+                        <span class="stat-icon green">✓</span>
+                    </div>
+                    <h2>Active</h2>
+                    <p>Ready for your next session</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Flashcard Learning -->
+        <section id="study" class="study-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">FOCUS & PRACTICE</p>
+                    <h2>Study your flashcards</h2>
+                </div>
+
+                <span class="live-label">● Ready to learn</span>
+            </div>
+
+            <div class="learning-layout">
+
+                <div class="flashcard-area">
+
+                    <div class="flashcard" id="flashcard">
+
+                        <span class="card-label">QUESTION</span>
+
+                        <h2 id="cardTitle">Welcome to Flashly!</h2>
+
+                        <p id="cardContent">
+                            Click Show Answer to reveal your answer.
+                        </p>
+
+                        <div class="card-decoration">✧</div>
+
+                    </div>
+
+                    <div class="card-actions">
+                        <button id="showAnswerBtn" class="reveal-btn">
+                            ✦ Show Answer
+                        </button>
+                    </div>
+
+                    <div class="navigation">
+                        <button id="previousBtn" class="secondary-btn">
+                            ← Previous
+                        </button>
+
+                        <button id="nextBtn" class="next-btn">
+                            Next →
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="study-info">
+
+                    <div class="info-icon">✧</div>
+
+                    <h3>Make learning<br>your superpower.</h3>
+
+                    <p>
+                        Think about the question before revealing
+                        the answer. Active recall helps you practice
+                        what you know.
+                    </p>
+
+                    <div class="mini-divider"></div>
+
+                    <div class="study-tip">
+                        <span>💡</span>
+                        <div>
+                            <h4>Learning tip</h4>
+                            <p>Practice regularly and review difficult cards.</p>
+                        </div>
+                    </div>
+
+<div class="progress-widget">
+    <div class="progress-heading">
+        <h4>Learning progress</h4>
+        <strong id="progressPercent">0%</strong>
+    </div>
+
+    <div class="progress-track">
+        <div class="progress-fill" id="progressBar"></div>
+    </div>
+
+    <p id="progressText">0 of 0 cards reviewed</p>
+</div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Manage Flashcards -->
+        <section id="manage" class="manage-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">BUILD YOUR COLLECTION</p>
+                    <h2>Manage flashcards</h2>
+                </div>
+            </div>
+
+            <div class="manage-card">
+
+                <div class="manage-intro">
+                    <span class="manage-icon">＋</span>
+                    <div>
+                        <h3>Create your next card</h3>
+                        <p>Add a question and its answer to your collection.</p>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="questionInput">Your question</label>
+
+                    <input
+                        type="text"
+                        id="questionInput"
+                        placeholder="Example: What is JavaScript?"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="answerInput">Your answer</label>
+
+                    <textarea
+                        id="answerInput"
+                        placeholder="Write your answer here..."
+                    ></textarea>
+                </div>
+
+                <div class="manage-actions">
+
+                    <button id="addBtn" class="add-btn">
+                        + Add Flashcard
+                    </button>
+
+                    <button id="editBtn" class="secondary-btn">
+                        Update
+                    </button>
+
+                    <button id="deleteBtn" class="delete-btn">
+                        Delete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- My Flashcards Collection -->
+<section id="collection" class="collection-section">
+
+    <div class="section-heading">
+        <div>
+            <p class="section-subtitle">YOUR PERSONAL LIBRARY</p>
+            <h2>My Flashcards</h2>
+        </div>
+    </div>
+
+    <div class="collection-card">
+
+        <div class="collection-header">
+            <div>
+                <h3>Your collection</h3>
+                <p>Find and explore your saved flashcards.</p>
+            </div>
+
+            <span id="collectionCount">0 cards</span>
+        </div>
+
+        <input
+            type="text"
+            id="searchCards"
+            placeholder="Search your flashcards..."
+        >
+
+        <div id="flashcardList" class="flashcard-list"></div>
+
+    </div>
+
+</section>
+
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-brand">flashly<span>.</span></div>
+            <p>Made for curious minds. Keep learning!</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

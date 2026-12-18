@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b2a">
+    <title>QuoteVerse | The Art of Words</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">Q</div>
+            <div>
+                <h2>QuoteVerse</h2>
+                <span>THE ART OF WORDS</span>
+            </div>
+        </div>
+
+        <div class="side-label">MENU</div>
+
+        <nav>
+            <a href="#home" class="nav-link active">
+                <span>⌂</span> Discover
+            </a>
+            <a href="#favorites" class="nav-link">
+                <span>♡</span> My Collection
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="mini-note">
+                <span>✦ A LITTLE REMINDER</span>
+                <p>Words have the power to change the way we see the world.</p>
+            </div>
+            <p class="side-footer">Made for curious minds.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR DAILY DOSE OF INSPIRATION</p>
+                <h1>Discover beautiful words<span>.</span></h1>
+            </div>
+            <div class="date-label" id="todayDate">YOUR DAILY SPACE</div>
+        </header>
+
+        <section class="hero" id="home">
+
+            <div class="hero-top">
+                <span class="hero-tag">✦ DAILY INSPIRATION</span>
+                <span class="hero-number">01 / INSPIRE</span>
+            </div>
+
+            <div class="quote-content">
+                <div class="quote-mark">“</div>
+                <p id="quoteText">
+                    Great things are done by a series of small things brought together.
+                </p>
+                <div class="quote-author" id="quoteAuthor">
+                    — Vincent van Gogh
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span class="category-label" id="quoteCategory">
+                    ✦ MOTIVATION
+                </span>
+
+                <div class="quote-actions">
+                    <button id="favoriteBtn" class="icon-btn" title="Add to favourites">♡</button>
+                    <button id="copyBtn" class="icon-btn" title="Copy quote">▢</button>
+                    <button id="shareBtn" class="icon-btn" title="Share quote">↗</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="discover-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR INSPIRATION</p>
+                    <h2>Explore by mood</h2>
+                </div>
+                <span class="small-note">Choose what you need today.</span>
+            </div>
+
+            <div class="category-list">
+                <button class="category-btn active" data-category="All">✦ All quotes</button>
+                <button class="category-btn" data-category="Motivation">⚡ Motivation</button>
+                <button class="category-btn" data-category="Success">↗ Success</button>
+                <button class="category-btn" data-category="Life">☼ Life</button>
+                <button class="category-btn" data-category="Wisdom">✧ Wisdom</button>
+            </div>
+
+            <div class="generator-card">
+                <div>
+                    <span class="generator-label">A NEW PERSPECTIVE AWAITS</span>
+                    <h3>Let the right words<br>find you today.</h3>
+                    <p>Take a moment. Read something meaningful.</p>
+                </div>
+
+                <button id="newQuoteBtn" class="generate-btn">
+                    Generate quote <span>↗</span>
+                </button>
+            </div>
+
+        </section>
+
+        <section class="favorites-section" id="favorites">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL LIBRARY</p>
+                    <h2>Saved for later <span class="heart">♡</span></h2>
+                </div>
+                <span class="saved-count" id="savedCount">0 SAVED</span>
+            </div>
+
+            <div id="favoritesList" class="favorites-grid">
+                <div class="empty-state">
+                    <span>♡</span>
+                    <h3>Your collection starts here.</h3>
+                    <p>Save quotes that speak to you.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>QUOTEVERSE © 2026</span>
+            <span>Collect words. Create meaning. ✦</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<div id="toast" class="toast">Quote copied!</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
